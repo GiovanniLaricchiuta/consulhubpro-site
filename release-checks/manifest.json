@@ -44,7 +44,8 @@
     "social-media.html",
     "sostenibilita.html",
     "startup-spin-off-open-innovation.html",
-    "strategia-sviluppo-pmi.html"
+    "strategia-sviluppo-pmi.html",
+    "costo-assunzione-dipendente.html"
   ],
   "files": {
     "ai-automazioni.html": "1589e18cf35497e0540ea77c6721c131e66a2fa6041cef98721c8719b8d46403",
@@ -108,7 +109,7 @@
     "fine-tuning-01.js": "685dcf6a612fb84c5bc2b4ac30f40a73f20ab7f85f2a5b97a31a449a154c13e1",
     "fine-tuning-02.css": "9fdee65f8971f8b66582852e950560da4c612467773dbd1f21ca51b24d0c754f",
     "formazione-finanziata-opportunita-studi.html": "8a5ebb6bab1937183f305fa5e933ffe383150dc50fd0a6bfe49c26d82855131e",
-    "formazione-finanziata.html": "3b18466d5d05e313511e74a2c83143038f2f07cc1b88fc51488eafc1f507a229",
+    "formazione-finanziata.html": "3b4e559744adb089cd87a00f181511cee8cdfd519e78e93ce0e75f015624e00f",
     "full.css": "5e974dca840b0ba9b76af93d7709bb90edd498dc15a68923a30732c65305c5f9",
     "funnel-marketing.html": "1744f316cc73723d7bb285f064ebdd37641bd8d1c52ab4b8f7ab1dff1acb166d",
     "gestione-del-rischio.html": "bfa54f0f1a832e6d3bcc3c1992103c5b88d7b406c6a28d2064f93f19cfa60151",
@@ -233,7 +234,7 @@
     "sicurezza-sul-lavoro.html": "50452daddc92938cb79a7fbe680467ec8735d5b64d94a1a2853767538b5c1df9",
     "site.css": "87e4847c9dd744c28bd0dffac4ed970e2354f79c8d4ce06a134927ab5b0a5175",
     "site.js": "a07b1b1ddf43a6face91b60b484d2a5e7bb4a6d8beb4c5950353fdde2a7943fd",
-    "sitemap.xml": "5781606baf2aec084f9d5b76833c34e178ca2313ddbe588b302fa91cb902737f",
+    "sitemap.xml": "999b5e24e158202e185a91fb674abcc2c39d41074635d681ecba4b6ea2f680db",
     "siti-web.html": "d2fd85d7dbbf3c842831a2b53af996f61b0e518593e1395da6da20bfc556946b",
     "social-media.html": "f908b642dbe979f49b6d5323985982ffa34454553abc82c3870adb0d18bd65fe",
     "sostenibilita.html": "73416d363cc33eb96842b25f44a18d8d5a9b71232d6c228b10002731dae9ebae",
@@ -269,7 +270,8 @@
     "inner-media/lead-1200.webp": "609ef54f519a19c1e3f28d79c6666a122e7e06fe7f004be9804a55e0dfe568bb",
     "inner-media/lead-640.webp": "ed61063df25a9d213b44826e8cfbb6f4f81fb252f927353a4a077dc11d5624f3",
     "inner-media/model-1400.webp": "d6ce9596da6ed559df0d906158406d39ea2830a34362cb6000535244c7e834eb",
-    "inner-media/model-640.webp": "9b3a5eccc8da64fc572fbff11efe45324fab37b34620bf5a8e2fc18d7e8ef4a1"
+    "inner-media/model-640.webp": "9b3a5eccc8da64fc572fbff11efe45324fab37b34620bf5a8e2fc18d7e8ef4a1",
+    "costo-assunzione-dipendente.html": "3b8c598aa7d6226384ec6ccf10dfbf8c40020c907b166480641f4708e3b07038"
   },
   "hashNormalization": "lf-text-v1",
   "releasePrivacyStatus": "Form.taxi endpoint and supplement verified locally; owner authorized release, with one public-origin test after deployment. Email receipt must not be inferred from HTTP success.",
