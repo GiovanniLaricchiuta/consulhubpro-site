@@ -1,5 +1,5 @@
 import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import crypto from 'node:crypto';import zlib from 'node:zlib';
-import {ROOT as root,BASE,manifest as base,baselineSources} from './base.mjs';
+import {ROOT as root,BASE,manifest as base,baselineSources,homeCheckupBlock,homeCheckupBefore} from './base.mjs';
 import {studioGuideText} from './studio-guide.mjs';
 process.chdir(root);
 const norm=b=>b.toString().replace(/\r\n/g,'\n'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
@@ -13,6 +13,10 @@ for(const [file,expected]of Object.entries(base.files)){
  if(expectedChanged.has(file))continue;
  const contents=fs.readFileSync(file);
  let input=base.hashNormalization==='lf-text-v1'&&(/\.(html|css|js|xml|txt|md|json|svg)$/i.test(file)||file==='CNAME')?norm(contents):contents;
+ if(file==='index.html'){
+  assert.equal(input.split(homeCheckupBlock+homeCheckupBefore).length,2,'Homepage CheckUp CTA placement');
+  input=input.replace(homeCheckupBlock,'');
+ }
  if(file==='sitemap.xml'){
   assert(input.endsWith(approvedAdditions+'</urlset>\n'),'Expected the exact allowed sitemap additions at the end');
   input=input.replace(approvedAdditions,'');
