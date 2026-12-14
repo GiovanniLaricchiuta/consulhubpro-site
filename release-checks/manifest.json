@@ -272,8 +272,9 @@
     "inner-media/lead-640.webp": "ed61063df25a9d213b44826e8cfbb6f4f81fb252f927353a4a077dc11d5624f3",
     "inner-media/model-1400.webp": "d6ce9596da6ed559df0d906158406d39ea2830a34362cb6000535244c7e834eb",
     "inner-media/model-640.webp": "9b3a5eccc8da64fc572fbff11efe45324fab37b34620bf5a8e2fc18d7e8ef4a1",
-    "costo-assunzione-dipendente.html": "db3816ec1baa0abae15d3becb24177414e431754b3d65d6e70488374d5d85b01",
-    "piano-assunzioni-aziende-multisede.html": "e46f2def4ba6230ad912d8aafef0e81f050fd6a8d9d0603d8b671fadce96fe6d"
+    "costo-assunzione-dipendente.html": "e6574ffa4dc2fb01a0d2561bf8f1d502a198b0c4f30ccf18f6b42eb26cc5ee82",
+    "piano-assunzioni-aziende-multisede.html": "e46f2def4ba6230ad912d8aafef0e81f050fd6a8d9d0603d8b671fadce96fe6d",
+    "assunzioni-calcolo.js": "b2d99bf26bf166eb2bd109dde8a3eb5bd84d51d1887da47a7994a324eede7353"
   },
   "hashNormalization": "lf-text-v1",
   "releasePrivacyStatus": "Form.taxi endpoint and supplement verified locally; owner authorized release, with one public-origin test after deployment. Email receipt must not be inferred from HTTP success.",
