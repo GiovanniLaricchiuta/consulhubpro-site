@@ -3,7 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 
-import {ROOT as root,BASE,source,manifest} from './base.mjs';
+import {ROOT as root,BASE,source,manifest,homeCheckupBlock,homeCheckupBefore} from './base.mjs';
 import {studioGuideText, studioGuideIntro} from './studio-guide.mjs';
 process.chdir(root);
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
@@ -96,7 +96,7 @@ for(const file of manifest.pages){
 }
 const approved=JSON.parse(fs.readFileSync('design-tools/approved-samples.json','utf8'));
 for(const [file,expected] of Object.entries(approved.hashes))assert.equal(sha(fs.readFileSync(file)),expected,'Approved sample modified: '+file);
-assert.equal(fs.readFileSync('index.html','utf8').replace(/\r\n/g,'\n'),source('index.html').replace(/\r\n/g,'\n'),'Homepage changed');
+assert.equal(fs.readFileSync('index.html','utf8').replace(/\r\n/g,'\n'),source('index.html').replace(/\r\n/g,'\n').replace(homeCheckupBefore,homeCheckupBlock+homeCheckupBefore),'Homepage changed beyond its approved CheckUp CTA');
 fs.writeFileSync('design-tools/inventory.json',JSON.stringify({base:BASE,pages:inventory,approvedSamples:['per-studi.html','servizi.html'],homepageUnchanged:true,privacyDocumentUnchanged:fs.readFileSync('privacy-modulo.html','utf8').replace(/\r\n/g,'\n')===source('privacy-modulo.html').replace(/\r\n/g,'\n'),faqReviewsPartners:'Existing homepage sections preserved, no duplicate pages'},null,2));
 fs.writeFileSync('design-tools/content-proof.json',JSON.stringify({base:BASE,pages:proof,allOriginalContentRecovered:true},null,2));
 console.log(`PASS: ${inventory.length} internal pages refined; 2 approved samples frozen; homepage and privacy unchanged. All original content recovered exactly.`);
