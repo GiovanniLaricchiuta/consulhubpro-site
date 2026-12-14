@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 
 import {ROOT as root,BASE,source,manifest} from './base.mjs';
+import {studioGuideText, studioGuideIntro} from './studio-guide.mjs';
 process.chdir(root);
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 function replaceDiv(html,replacement){const start=html.indexOf('<div class="inner-visual">');assert(start>=0);const re=/<\/?div\b[^>]*>/g;re.lastIndex=start;let depth=0,m;while(m=re.exec(html)){depth+=m[0].startsWith('</')?-1:1;if(!depth)return{html:html.slice(0,start)+replacement+html.slice(re.lastIndex),old:html.slice(start,re.lastIndex)}}throw Error('Unbalanced visual')}
@@ -78,9 +79,15 @@ for(const file of manifest.pages){
   assert.equal(html.split(intro).length,2,'Ambiguous training introduction');
   html=html.replace(heroActions,added(paths)+heroActions).replace(intro,added(contacts)+intro);
  }
+ if(file==='formazione-finanziata-opportunita-studi.html'){
+  const target='<h2 id="opportunita">';
+  assert.equal(html.split(target).length,2,'Ambiguous studio guide intro');
+  html=studioGuideText(html).replace(target,added(studioGuideIntro)+target);
+ }
  // Reversible, exact proof: no original content, CTA, metadata or integration was changed.
  let undone=strip(html).replace('refined-inner refined-'+type+' composition-'+composition+' ','').replace('<link rel="stylesheet" href="inner-premium.css"><script type="module" src="inner-premium.js"></script>','');
  if(visual)undone=undone.replace(visual,oldVisual);
+ if(file==='formazione-finanziata-opportunita-studi.html')undone=studioGuideText(undone,true);
  assert.equal(undone,original,'Original content changed: '+file);
  fs.writeFileSync(file,html);
  inventory.push({file,type,family,composition,originalSha256:sha(original),newSha256:sha(html),chapters:items.length,photos:[...html.matchAll(/<img[^>]*src="([^"]+)"/g)].map(m=>m[1]).filter(x=>!x.includes('logo')&&!x.includes('partner'))});
