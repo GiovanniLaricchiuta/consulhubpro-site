@@ -71,6 +71,7 @@ for(const file of manifest.pages){
         <p>Indica quante persone vorresti formare, su quali competenze e in quale periodo. Se conosci il fondo interprofessionale a cui aderisci, segnalalo; altrimenti si parte da quella verifica, coinvolgendo il tuo consulente del lavoro se lo desideri. Prima di decidere, chiariremo quali attività possono rientrare nel piano e quali eventuali costi restano a tuo carico.</p>
         <p>Nel modulo scrivi «Sono un’azienda». Per il primo confronto non servono documenti o dati dei dipendenti. Il finanziamento non è automatico: dipende dai requisiti e dalle condizioni applicabili.</p>
         <a class="underlink" href="contatti.html#modulo">Verifica se puoi attivare un percorso formativo <span aria-hidden="true">↗</span></a>
+        <p>Se stai pianificando nuovi ingressi, confronta anche <a href="costo-assunzione-dipendente.html">quanto può costare un’assunzione</a> prima di definire il budget.</p>
       </article>
     </div>
   </section>`;

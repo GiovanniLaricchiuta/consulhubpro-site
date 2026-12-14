@@ -9,5 +9,5 @@ try{
  const clip=await fetch(origin+'/film/chp-originale.mp4',{headers:{Range:'bytes=0-127'}});assert.equal(clip.status,206);assert.equal((await clip.arrayBuffer()).byteLength,128);
  for(const blocked of ['.git/config','design-tools/base-c696014.json.gz','release-checks/manifest.json'])assert.equal((await fetch(origin+'/'+blocked)).status,403);
  const css=await fetch(origin+'/inner-premium.css');assert.equal(css.status,200);
- console.log('PASS HTTP: 45 pages + privacy, identical HTML, video byte range, development noindex header and blocked repository metadata. No contact submission performed.');
+ console.log(`PASS HTTP: ${pages.length} pages + privacy, identical HTML, video byte range, development noindex header and blocked repository metadata. No contact submission performed.`);
 }finally{server.kill();}
