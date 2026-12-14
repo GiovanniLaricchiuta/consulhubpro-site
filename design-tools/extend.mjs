@@ -48,6 +48,36 @@ for(const file of manifest.pages){
  }else if(type==='pilastro'&&items.length){
   html=html.replace('<div id="scopri"',added(chapterNav(items,'pillar-reading-path'))+'<div id="scopri"');
  }
+ if(file==='formazione-finanziata.html'){
+  const paths=`<nav class="inner-actions" aria-label="Scegli il percorso per la formazione finanziata">
+    <a class="button primary" href="#formazione-studio">Sono uno studio <span aria-hidden="true">↓</span></a>
+    <a class="underlink" href="#formazione-azienda">Sono un’azienda <span aria-hidden="true">↓</span></a>
+  </nav>`;
+  const contacts=`<section class="section-pad" aria-labelledby="formazione-percorsi">
+    <div class="section-label"><span>DA DOVE PARTIRE</span><span>STUDI E AZIENDE</span></div>
+    <h2 id="formazione-percorsi">Come attivare la formazione finanziata</h2>
+    <div class="contact-options">
+      <article>
+        <div class="anchor-alias" id="formazione-studio"></div>
+        <h3>Formazione finanziata per i clienti dello studio</h3>
+        <p>Un’azienda cliente vuole formare i dipendenti? Parti dal bisogno, dal numero indicativo di persone e dal periodo in cui vorrebbe svolgere i corsi. CHP coordina il confronto con lo specialista, che verifica adesione al fondo, requisiti e fattibilità e chiarisce come seguire piano formativo e rendicontazione. Il rapporto con l’azienda resta al tuo studio.</p>
+        <p>Nel modulo scrivi «Sono uno studio» e descrivi il bisogno senza inserire nomi, documenti o dati dei clienti.</p>
+        <a class="underlink" href="contatti.html#modulo">Verifica come attivare un percorso per i tuoi clienti <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <div class="anchor-alias" id="formazione-azienda"></div>
+        <h3>Formazione finanziata per la tua azienda</h3>
+        <p>Indica quante persone vorresti formare, su quali competenze e in quale periodo. Se conosci il fondo interprofessionale a cui aderisci, segnalalo; altrimenti si parte da quella verifica, coinvolgendo il tuo consulente del lavoro se lo desideri. Prima di decidere, chiariremo quali attività possono rientrare nel piano e quali eventuali costi restano a tuo carico.</p>
+        <p>Nel modulo scrivi «Sono un’azienda». Per il primo confronto non servono documenti o dati dei dipendenti. Il finanziamento non è automatico: dipende dai requisiti e dalle condizioni applicabili.</p>
+        <a class="underlink" href="contatti.html#modulo">Verifica se puoi attivare un percorso formativo <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>`;
+  const heroActions='<div class="inner-actions">', intro='<div id="scopri"';
+  assert.equal(html.split(heroActions).length,2,'Ambiguous training hero actions');
+  assert.equal(html.split(intro).length,2,'Ambiguous training introduction');
+  html=html.replace(heroActions,added(paths)+heroActions).replace(intro,added(contacts)+intro);
+ }
  // Reversible, exact proof: no original content, CTA, metadata or integration was changed.
  let undone=strip(html).replace('refined-inner refined-'+type+' composition-'+composition+' ','').replace('<link rel="stylesheet" href="inner-premium.css"><script type="module" src="inner-premium.js"></script>','');
  if(visual)undone=undone.replace(visual,oldVisual);
