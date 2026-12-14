@@ -12,8 +12,8 @@ const forbidden=/form(?:a)?[\s._-]*azienda|e[\s._-]*b[\s._-]*i[\s._-]*l[\s._-]*p
 function checkPublicDirectory(directory){for(const entry of fs.readdirSync(directory,{withFileTypes:true})){
  if(entry.name==='.git')continue;const file=new URL(entry.name+(entry.isDirectory()?'/':''),directory);
  if(entry.isDirectory())checkPublicDirectory(file);
- else if(/\.(html|js|css|xml|json|txt|md|svg|yml)$/.test(entry.name)){
-  const text=fs.readFileSync(file,'utf8');assert.equal([...text.matchAll(forbidden)].length,0,'Unauthorized public pillar reference: '+file.pathname);
+ else if(/\.(html|js|mjs|css|xml|json|txt|md|svg|yml)$/.test(entry.name)){
+  const text=fs.readFileSync(file,'utf8');assert(!/[a-z0-9._%+-]+(?:@|%40|&#64;|&#x40;)consulhubpro\.it\b/ig.test(text.replace(/\binfo(?:@|%40|&#64;|&#x40;)consulhubpro\.it\b/ig,'')),'Private CHP mailbox in publication: '+file.pathname);assert.equal([...text.matchAll(forbidden)].length,0,'Unauthorized public pillar reference: '+file.pathname);
  }
 }}
 checkPublicDirectory(root);console.log('PASS: zero unauthorized pillar references in all publication text files.');

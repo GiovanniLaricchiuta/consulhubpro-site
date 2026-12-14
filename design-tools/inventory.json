@@ -6,8 +6,8 @@
       "type": "servizio",
       "family": 4,
       "composition": "focus",
-      "originalSha256": "8468fe34819f9f39b4f69479a05be06c11d73dd8962b36cf927bdd63f0577afd",
-      "newSha256": "1589e18cf35497e0540ea77c6721c131e66a2fa6041cef98721c8719b8d46403",
+      "originalSha256": "375ca1510c3f9573eaddfef9aee29ac4271bc3849ad2efadfdeac7e8d79bb7d4",
+      "newSha256": "9789e4de418c1c1bfbe55b44c33488e8e2050ddb06b1338960470dce9502f74f",
       "chapters": 5,
       "photos": [
         "media/ai-automazioni-1200.webp"
@@ -18,8 +18,8 @@
       "type": "pilastro",
       "family": 0,
       "composition": "pillar-split",
-      "originalSha256": "8c522ec30fcb201c4b669e0305d9485984bdc806b5ab42646b6ceda9ab26c529",
-      "newSha256": "bf9fb00a12b9bdaf85f305c60a5ac988708db35e5e161c950330465c411982da",
+      "originalSha256": "aacdd89f8316118f07343f97c41ccf3d9c282999b48dbd694380982de54c0176",
+      "newSha256": "c484e5f97e1c09f61bd916d8051b10c7df181868892337b191737c78fb65941a",
       "chapters": 6,
       "photos": [
         "media/assistenza-contrattuale-1200.webp"
@@ -30,8 +30,8 @@
       "type": "articolo",
       "family": 0,
       "composition": "cover",
-      "originalSha256": "02a8a62a50006e6fa042d0079fb609c7be6b93b071daa6b44598117af6179d84",
-      "newSha256": "febdf39fc224796b07eae1f9f75cbc1358c27f847ee723036d4b769f0a9bb625",
+      "originalSha256": "ea3ac6d0068cb035c91465f66d4439586e3bc346023222632fa0d35d97709931",
+      "newSha256": "f66c6097aa7ff58671a7918a6e543f0b37cf490c6df63ba143179b6995739c2b",
       "chapters": 6,
       "photos": [
         "media/aumentare-marginalita-studio-consulenza-lavoro-1200.webp"
@@ -42,8 +42,8 @@
       "type": "articolo",
       "family": 0,
       "composition": "essay",
-      "originalSha256": "1b6b457c478b345ad2b5e8b31eebccddbcfb4c92dfa2dcafeb0e5e1e7e325388",
-      "newSha256": "a434d32b13635d8133ab480769ed40dd2983466c6b7b99bebac9166373250c67",
+      "originalSha256": "5852bc0d2164178038d63ce3ac66741016981bba9c5e94380388eac2b16253e1",
+      "newSha256": "5fb9c1da1da66c4ea28b104afb53c8a1483fad9051138921e67a99507b394edb",
       "chapters": 7,
       "photos": [
         "media/aumentare-valore-cliente-senza-assumere-1200.webp"
@@ -54,8 +54,8 @@
       "type": "servizio",
       "family": 0,
       "composition": "dossier",
-      "originalSha256": "1814d2d10745368df647c0d889590a06176fb2ac020454d40cd423730172b4da",
-      "newSha256": "a6a8fe68f14253b1fdea178c08c0bf97b8fae7f04a7f0fbe344b0945ea63f8ff",
+      "originalSha256": "2b69f234d82fb23b99896fef21cfd2afeb202b4695983dee9efdc1bd3b775e9f",
+      "newSha256": "e0722145184237d952bfce7165e09b5f7cc1606cf40677ac0da81338ff173c86",
       "chapters": 3,
       "photos": [
         "media/bandi-finanza-agevolata-1200.webp"
@@ -66,8 +66,8 @@
       "type": "pilastro",
       "family": 0,
       "composition": "pillar-wide",
-      "originalSha256": "c2e9b4971a2361802599ee945299e845a63f233f3e52cfc978a3592f6f3827c5",
-      "newSha256": "aae08585c61c4f456da2a9d7fe7ab63f0f3ffe13ad25104d012b86ae1c42dd9a",
+      "originalSha256": "ce2e62c2a93033554ddbbb830852cdeddb67c047c7e5239da6ee66ecf91a2b81",
+      "newSha256": "24f981b2f9ebc95e961e009c11d2eab961d3c3885c17a1666216122c2d8e261c",
       "chapters": 6,
       "photos": [
         "media/ente-bilaterale-1200.webp"
@@ -78,8 +78,8 @@
       "type": "journal",
       "family": 0,
       "composition": "journal",
-      "originalSha256": "8619dc03d8c5070f349caffcbeae7f5da5ad98d5261d3b32821d7bd584bbef3e",
-      "newSha256": "543f07999b007b3ff12c122c419ffcb010e00e372fe19d6575684a1cdb459575",
+      "originalSha256": "57eb26ec8421489bb1c57c10e56e2801a8cd828ca5553942cdca5e85b825ba56",
+      "newSha256": "5a0f986b87c20f79e96dbcb33f3ec5bf1083af6aab9930b264bc6f8f3fd4b5e1",
       "chapters": 0,
       "photos": [
         "media/formazione-finanziata-opportunita-studi-1200.webp",
@@ -93,8 +93,8 @@
       "type": "servizio",
       "family": 2,
       "composition": "process",
-      "originalSha256": "f3627eb89d133023cac031dea14c11db102b2784fb83b242734607e60cc16907",
-      "newSha256": "e13a585fb3f8eed62b842ad2425f01d78602b05858f6d44a906136b03f4bdfc0",
+      "originalSha256": "0b8100423fdfc1dea023812d1eebde03967bb92b0b4250f1b8652c9a51e7b3d1",
+      "newSha256": "7c09e9303ee9eea4a88ff05c1953781f8f71d3a3c180f9b2d4830d0b4c197a20",
       "chapters": 3,
       "photos": [
         "media/coaching-team-building-1200.webp"
@@ -105,8 +105,8 @@
       "type": "servizio",
       "family": 5,
       "composition": "process",
-      "originalSha256": "696c00c0c08cd35eb5126b09fbf1a202abf4e10aeadad9844e79c460b00a7316",
-      "newSha256": "9e8f7de62d9dda9cbe819b48297b6669ba25dc1c105b1236b431364933f0ea3a",
+      "originalSha256": "0be039c1112ecfacaff62b9f82aa2dc434eeba5ed0f8bb614ac10ffb77edc92d",
+      "newSha256": "2f94c5d8617f8eb98ee587694d6b19f877f550b09566f3d2e774164c92fa848c",
       "chapters": 5,
       "photos": [
         "media/compliance-aziendale-1200.webp"
@@ -117,8 +117,8 @@
       "type": "servizio",
       "family": 2,
       "composition": "process",
-      "originalSha256": "1788efcdc5e239d24116b1a80e82118b3f3490513ab502cb1be13b8bc1acfa49",
-      "newSha256": "a57f715b24a61dcdbf927d7b57b544e9618b1cc22036dcd719bf4cb5a5c0a319",
+      "originalSha256": "dc813637f37712c14cb1a59768de62c6acdd3b677d1f94df7f1c00a37a0f6986",
+      "newSha256": "79501c9651d171771dfe5f72b02c959c113259f3d1f8c6f09a81259af6aa40c3",
       "chapters": 3,
       "photos": [
         "media/consulenza-hr-1200.webp"
@@ -129,8 +129,8 @@
       "type": "contact",
       "family": 0,
       "composition": "contact",
-      "originalSha256": "469cc851b6aede8120776e4fbac60d715c8845122222a68f7e2cf1b0016de850",
-      "newSha256": "3deaa904a62b26fc997c527cdf83d2bf217fa318e5cdd5c7223420e1e251b30a",
+      "originalSha256": "b8d181144a4cbe40e84c99cf9417c6cec3c869ccea09181de41a16e0273c0539",
+      "newSha256": "c26270cdfe716255a9282a6ebb1c9949a32fff4bef5b512c43fc91e70cff29ea",
       "chapters": 0,
       "photos": []
     },
@@ -139,8 +139,8 @@
       "type": "servizio",
       "family": 3,
       "composition": "dossier",
-      "originalSha256": "733de28aaf8985e95bb6ae63234e80f978926ce65d3ebb55c7080b33ff729241",
-      "newSha256": "e82da33ff1c6cc1eaee12947b62cf9883e094eb6b472124dd9a12f48c940b711",
+      "originalSha256": "33d600db5d4bcaad7212e8b27168f04c2535e0ad4cb563b155279282b9106f93",
+      "newSha256": "bcab6fff4a4a5ab7cda8bc65dab539c96009a7ac10e1c7193c154ad8bd912195",
       "chapters": 3,
       "photos": [
         "media/contenuti-digitali-1200.webp"
@@ -151,8 +151,8 @@
       "type": "macroarea",
       "family": 0,
       "composition": "atlas",
-      "originalSha256": "5e638878be75e85a8a08cf079df2b4d3b0ac9879d9403a27ef21040521630d79",
-      "newSha256": "1b5e3ac4e5daec41e7c0a547bd87c389dd83a08959e6d5a64320572ceb16c012",
+      "originalSha256": "0e70408967fd50361cf49f6620507c8447e4c9c3bcd9705d610bdb7e5dc9fb4f",
+      "newSha256": "64853bb8247e59bd0cb7b6a092008646683012f4c1fcf00862a72fcd5d94f671",
       "chapters": 4,
       "photos": [
         "media/crescita-finanza-sviluppo-1200.webp"
@@ -163,8 +163,8 @@
       "type": "servizio",
       "family": 4,
       "composition": "focus",
-      "originalSha256": "319f68c8e76c3bfc3d2336b2f695b59abde7aaa76422a277f6af5650e9d21481",
-      "newSha256": "fa7cef811015ce4756f3119429376908212f33b54459bf4c8231c383dfa27d73",
+      "originalSha256": "78390a99317327e39e293a81e111741c51f77256bf82704a26c1c61f73e36bdc",
+      "newSha256": "b1397eff36a2b6ade3f90dbc65d4c67fff0e46b918804050afc34a077303cd66",
       "chapters": 5,
       "photos": [
         "media/cyber-security-1200.webp"
@@ -175,8 +175,8 @@
       "type": "macroarea",
       "family": 4,
       "composition": "atlas",
-      "originalSha256": "4135bdd29efd8063966d405178e0025caf9f47a8d0fbea18cfec010db7275b60",
-      "newSha256": "ebc25781e10099d0935ca1ea2ee3e10dc308cfdf030fe9f005e43b142ecaeb27",
+      "originalSha256": "118eb6635f29d685f23b439a74a1e544453ce156992c45ff25e2c4cd1969f59e",
+      "newSha256": "efc13d0eeff443dd8787c60bae246879badcd324de684c7d8a1b67b035d149b3",
       "chapters": 4,
       "photos": [
         "media/efficienza-operativa-it-audit03-1200.webp"
@@ -187,8 +187,8 @@
       "type": "servizio",
       "family": 1,
       "composition": "focus",
-      "originalSha256": "d920aa879590c7077b6c9512f844436d0bbcab2b04da1e3929090483a2d23684",
-      "newSha256": "06583efb9d0fb0ec6bac25d47c4419918c9bd751c228714bdadb97019c85c601",
+      "originalSha256": "7bb52c4b7e00d1d5adfb27525c3a732b7ff19d6a3fa1289ca8858f54cb0dbac2",
+      "newSha256": "f35c8abcae4d6cc3b7627fd2fe23cb6e506b32ec3a15b4d15fa8340ecfd53e7e",
       "chapters": 5,
       "photos": [
         "media/family-office-audit03-1200.webp"
@@ -199,8 +199,8 @@
       "type": "articolo",
       "family": 0,
       "composition": "cover",
-      "originalSha256": "21674c3f14c0e496c4f00081801b3eca069ca20987085e7942b85e2b445dfb08",
-      "newSha256": "8a5ebb6bab1937183f305fa5e933ffe383150dc50fd0a6bfe49c26d82855131e",
+      "originalSha256": "001e4c4b4e2435fcc8ce579186ec9b42cbde9dbffe3a62f580efa920efe33c09",
+      "newSha256": "8d3a1d98999c78421ad5b505341431fe4c5509fffa9ab86ec2ba56fcbcc68792",
       "chapters": 4,
       "photos": [
         "media/formazione-finanziata-opportunita-studi-1200.webp"
@@ -211,8 +211,8 @@
       "type": "pilastro",
       "family": 0,
       "composition": "pillar-split",
-      "originalSha256": "8fa2fa30f95f14d2e87102c0647b55cacf338efde7b7038abbacf27c66df027d",
-      "newSha256": "3b4e559744adb089cd87a00f181511cee8cdfd519e78e93ce0e75f015624e00f",
+      "originalSha256": "4da4a71477fdbc4a7188b5f6e08edc5c498c8bbca4bf0a1f92a085a7abea01cc",
+      "newSha256": "5e549723bc2bb1ea3f0e15acd2c86fe5a3b9ede96ad58cdf726354ca05577454",
       "chapters": 5,
       "photos": [
         "media/formazione-finanziata-1200.webp"
@@ -223,8 +223,8 @@
       "type": "servizio",
       "family": 3,
       "composition": "dossier",
-      "originalSha256": "6226bbb80fc5d22dafec56f3fd3295a4a51038975457bfc65dfa6bf49acbaae5",
-      "newSha256": "1744f316cc73723d7bb285f064ebdd37641bd8d1c52ab4b8f7ab1dff1acb166d",
+      "originalSha256": "c6f3027b83822213f7940b4f9384b0b2da367ef78956c45b133c44842f580937",
+      "newSha256": "e71be00c3107cedf84b806de8b992f388ee1cbdf62f97faaccbe11bc6fbe9b88",
       "chapters": 3,
       "photos": [
         "media/funnel-marketing-audit03-1200.webp"
@@ -235,8 +235,8 @@
       "type": "servizio",
       "family": 5,
       "composition": "process",
-      "originalSha256": "3a108f74bd1aa9bff495b8ca2b5feefecb6b43778099a9f3423afe19564e051c",
-      "newSha256": "bfa54f0f1a832e6d3bcc3c1992103c5b88d7b406c6a28d2064f93f19cfa60151",
+      "originalSha256": "081e2699274a3567a8387445762503b29a16afce90d037f1e301858da1c5dc15",
+      "newSha256": "03c995613c8e625f7d9fff49f046617bd6ccf80c3e97902765256120a0aeefc3",
       "chapters": 5,
       "photos": [
         "media/gestione-del-rischio-1200.webp"
@@ -247,8 +247,8 @@
       "type": "macroarea",
       "family": 2,
       "composition": "atlas",
-      "originalSha256": "b778f1d940765ef44ab89a35827beb31ddca9a3d23bcc608bd4eca01e4f0cf5a",
-      "newSha256": "33b1ad472a3e80ba3732f474ec5a596fe4207e64bb66ccbe3fd4740a92db293b",
+      "originalSha256": "c1bd02f65f4b00143bed150a6d802035c8ce60b5e5314387f1f6afd6e38101bf",
+      "newSha256": "cd6540ec1e4aa83d9fd04efa9dc69299138bc58630668b0b728d2576c3aa6d3d",
       "chapters": 4,
       "photos": [
         "media/hr-organizzazione-audit03-1200.webp"
@@ -259,8 +259,8 @@
       "type": "servizio",
       "family": 1,
       "composition": "focus",
-      "originalSha256": "9d50b3e434a33d7121705fa0bf5f2538350266c06075f97bb5148622cc22ce65",
-      "newSha256": "ee854e6e6eb57b06ba77ab025ef983285da463b2811c3363e39c3ed04a7af788",
+      "originalSha256": "7ea8f3eca601adf2da80b08cfa1d35c6f69da6f7e7d2808904c755a37869d175",
+      "newSha256": "ebf445dfed9f412daef571e50ad0e757618fa9317247c0bc5ea869bfcfa70644",
       "chapters": 5,
       "photos": [
         "media/internazionalizzazione-audit03-1200.webp"
@@ -271,8 +271,8 @@
       "type": "servizio",
       "family": 4,
       "composition": "focus",
-      "originalSha256": "0938037f693c44c0cece3cee0fe9433e31ad2582eedd730ff8ab2d06b774c6c7",
-      "newSha256": "f9361de0c2e6253eef87b92609f0cefde840c20b5ee3f9e7e94d950d8d5fc955",
+      "originalSha256": "5baaec7a2153d67541f2f85eba009d3fe03e885ca0a8cb338e92f80a5593c5e4",
+      "newSha256": "f7a760e1cabbef9d9502ceb9e68299dbf761c894e0d64d7353cd93cf95eba962",
       "chapters": 5,
       "photos": [
         "media/it-digitalizzazione-1200.webp"
@@ -283,8 +283,8 @@
       "type": "servizio",
       "family": 3,
       "composition": "dossier",
-      "originalSha256": "d8c2a0f68e2a9057a93e9f6523a918055db7dc736d488c64631b91f272396f0d",
-      "newSha256": "3c7a2a9ef952a9822b04d589dda501bb75ce5efd8abf4acb80de8ce3a6f0e43a",
+      "originalSha256": "318e27c013f98fc2b99061254e7fe3e42b3d4a36a46a4be2663dd6d159c8866f",
+      "newSha256": "4b7a3c57031e0d83d183d1616120f097820a16975bfb762ea5fa35adbf2cdc30",
       "chapters": 3,
       "photos": [
         "inner-media/lead-1200.webp"
@@ -295,8 +295,8 @@
       "type": "servizio",
       "family": 0,
       "composition": "dossier",
-      "originalSha256": "cec8dc91b34c5d01ec556d746d867d84781eb87ed8a9b36e8ceae91e6950b048",
-      "newSha256": "7c976be624dfdf6c76e41f5c4992eecca9a89ec5fd967d3f4dbc7d98680d3377",
+      "originalSha256": "261f75f0063d59e4e5d6291d9dbfd84f63c66bb4145c86f4e8a8a06b34b325be",
+      "newSha256": "75d94b869e8b124b774129e736a53b1a7cebeaf14fd1f07b24f4140bf31beb01",
       "chapters": 4,
       "photos": [
         "media/leasing-flotte-1200.webp"
@@ -307,8 +307,8 @@
       "type": "servizio",
       "family": 1,
       "composition": "focus",
-      "originalSha256": "9523698016151cd58d6bcd2b29b44147438e742b394535ec6fbc2e16c499b8f5",
-      "newSha256": "2edc6d6ead5ad591ea32207700a3d91ee3c6551ed29ac71b480d7ca151319c81",
+      "originalSha256": "f4ca39b6c8947f41af7e67ef22e8e672fdef817b95330ccddc130c9fc7841bae",
+      "newSha256": "5ddfa94863ba9a2b1b6726ef100ac45fe0ef3fe44971b7aaa3ca3fd473ff7df0",
       "chapters": 5,
       "photos": [
         "media/ma-operazioni-straordinarie-1200.webp"
@@ -319,8 +319,8 @@
       "type": "macroarea",
       "family": 3,
       "composition": "panorama",
-      "originalSha256": "88a8b3744b11c5d69328876937bbcfd49ff4ec87c7702e71594e074d786e63a0",
-      "newSha256": "85c06b4c7b0ccf2d3415ff2836741905faa024439bfbc8c795e8ffc5aaadc3a8",
+      "originalSha256": "7f32f872af34e7e4c74bae8a673d86eb958964104d4ce669f9b030acabe732e4",
+      "newSha256": "1df00713f7438e113c3a282c4cb2c0abd70e135271bd457307c8a5c542838baa",
       "chapters": 4,
       "photos": [
         "media/marketing-digitale-audit03-1200.webp"
@@ -331,8 +331,8 @@
       "type": "servizio",
       "family": 4,
       "composition": "focus",
-      "originalSha256": "3d994a012570c463045aaf69a958faba46a6c549ff4cafba4733ed90870529fb",
-      "newSha256": "c0297c098bf0b9e34095044e2420d863e6bda1057ffe150969e20db9a8227169",
+      "originalSha256": "74d08317f7dcce6e4c33c69855b8c0526e984dd131dd805221298dcd0ca7bb04",
+      "newSha256": "0902d9b5fe38d0c270c5d23e3c18e7e1c5c7b081685e685e2eeaa20810c32bd7",
       "chapters": 5,
       "photos": [
         "media/office-automation-1200.webp"
@@ -343,8 +343,8 @@
       "type": "articolo",
       "family": 0,
       "composition": "essay",
-      "originalSha256": "868827cdf1035e45753954d07a1405319783ada066783c7c4cb5aa6d0da2ea76",
-      "newSha256": "cb70c39dbe84af2d46c9178205af2b98a276a958957eb5c8168616c71de47279",
+      "originalSha256": "527f9cca6a34ad60c9f036919b99447fc65bd3cded3c6bbfc6400b37527f0f46",
+      "newSha256": "2b208b18006c8e36e58b2862348c39a84d0367836669d73c2aaf0616ff68989a",
       "chapters": 4,
       "photos": [
         "media/oltre-il-payroll-studi-consulenza-lavoro-1200.webp"
@@ -355,8 +355,8 @@
       "type": "macroarea",
       "family": 1,
       "composition": "panorama",
-      "originalSha256": "a1688e477ab7850dd3c813b601cbe82ec657d700b4f59c6693beb1754c2752c2",
-      "newSha256": "3594ccf808180d13d33698638066b230a4daf30df556c5915848c2da2dcd35f9",
+      "originalSha256": "9ae9ad4d43a6ce7e1acdf36ff988c6abe0aad127fc1ef1893223a06d219e6076",
+      "newSha256": "bd9286052220b1afed26a8e3ca56abcd68ff04c74120a2b6910be141ada09d9e",
       "chapters": 5,
       "photos": [
         "media/operazioni-strategiche-continuita-1200.webp"
@@ -367,8 +367,8 @@
       "type": "servizio",
       "family": 1,
       "composition": "focus",
-      "originalSha256": "b1d05e4147e0ea304bd413d2c98b1bc1f24301462265e5fb15212fc45a09d237",
-      "newSha256": "b055bd81ae9c5ee54f8c86daa6b1f7dc9041499a069adef263a069dbe23cce9d",
+      "originalSha256": "35004a0cba00b4c0bd76774fdc8a237b240aef3bad3f23e65c4573a5bbfdf0cc",
+      "newSha256": "f058c60168dbfcd70a654c35f8b96f7cee66a97444f09f3599253222ae441b85",
       "chapters": 5,
       "photos": [
         "media/passaggio-generazionale-audit03-1200.webp"
@@ -379,8 +379,8 @@
       "type": "model",
       "family": 0,
       "composition": "model",
-      "originalSha256": "4d600e5743c2342c6ad115d0ac648bc9d4dda21b082d7a6f1e2dffe2da44a6b3",
-      "newSha256": "d02a7edb06bcf28fbc9598efdceb68010d782ace1f0d52141840452d9a05ca44",
+      "originalSha256": "9dc17b48ad94e1da47213bc65f4ceb82eeb213b1b000d2b2378ba49cac2b7c3c",
+      "newSha256": "f5fbe9ba027c88022636e279212148a1b1f0d555c101c3a15854f49b1de93ff7",
       "chapters": 4,
       "photos": [
         "inner-media/model-1400.webp"
@@ -391,8 +391,8 @@
       "type": "pillars",
       "family": 0,
       "composition": "pillars",
-      "originalSha256": "59392f0ee74c431233cc7c5ca1b73fd306908b0f9e1412a449acc5fcab8f3b7c",
-      "newSha256": "62c77494fcf3e8402ce5eed5dc0b76511e3b5c69aa42344c05268e34103248a8",
+      "originalSha256": "aa8b0c6a28c8729d6ec6f41f12da6ca9dad708b43c8c99306f47b5bd2880187d",
+      "newSha256": "2e5ed14bd47979c4bf0e91e6a2ff077e5fff5831325d765cf7df958526a5c5f7",
       "chapters": 8,
       "photos": []
     },
@@ -401,8 +401,8 @@
       "type": "servizio",
       "family": 2,
       "composition": "process",
-      "originalSha256": "1869becff07e924e98f88ef15fff8364657333e5617a942edfdb1054b7abe8da",
-      "newSha256": "39e630a307d1297ffdb8e53da941a030035b8b64c411683b314b520c27a4e66a",
+      "originalSha256": "a3a0383b27d361d2d495b997e4fce35de4425ee2b81ab6c06446357fbcb97440",
+      "newSha256": "31bf0abd132bfca468b45897aa2639b2a656666873167460c8dc8b95084d5d3d",
       "chapters": 3,
       "photos": [
         "media/ricerca-personale-1200.webp"
@@ -413,8 +413,8 @@
       "type": "servizio",
       "family": 0,
       "composition": "dossier",
-      "originalSha256": "658a4d6a5d7e2f15e6449fb102702b1ea5d4608d2b0b7626a72407ff09210f46",
-      "newSha256": "6072da0d5b6228a6e69fdf4ac3a59a6499dc0dfad01e5551aff81633bfea985e",
+      "originalSha256": "89c86e832c8ccff2925501fcae61f581a5aad1d80c48172f74b17860a0425f59",
+      "newSha256": "fed06c0de24249c1f98da06e8e20dbcfa95ba9d98abddaf96188f62d6c29e5bc",
       "chapters": 3,
       "photos": [
         "media/servizi-assicurativi-1200.webp"
@@ -425,8 +425,8 @@
       "type": "macroarea",
       "family": 5,
       "composition": "panorama",
-      "originalSha256": "09b4f73ab11533db569ca59e8ef0695686a2e882d51371d2ba0dcffa74dcc848",
-      "newSha256": "c2c71d0c5f420757c697c3c24f88f09863e7cd8eabd91e80f03be7043b306170",
+      "originalSha256": "a6412e628a22dc497c5fd1b3b306fd941c952c986256023b2dd880bb562b054d",
+      "newSha256": "68bcb2b8bb084eecd844a42c822de6378ded737701e0dd4ef129bb9297d8be0d",
       "chapters": 4,
       "photos": [
         "media/sicurezza-compliance-sostenibilita-1200.webp"
@@ -437,8 +437,8 @@
       "type": "servizio",
       "family": 5,
       "composition": "process",
-      "originalSha256": "78adc8cd6327df61adfe978e9cea8536436952c4f741d33190730abebdb2d843",
-      "newSha256": "50452daddc92938cb79a7fbe680467ec8735d5b64d94a1a2853767538b5c1df9",
+      "originalSha256": "89213b8c0573fd77b59fa3f299d793de0c7202689378115e610840389c3ea4a6",
+      "newSha256": "08a8d35e80803ad6d18b019b2365763cb30cea9f510e4f3433815357f01931c3",
       "chapters": 3,
       "photos": [
         "media/sicurezza-sul-lavoro-1200.webp"
@@ -449,8 +449,8 @@
       "type": "servizio",
       "family": 3,
       "composition": "dossier",
-      "originalSha256": "98c484366b93bbed8ecf275754f60157381d0b5af29ed835e533e0d54254b2c9",
-      "newSha256": "d2fd85d7dbbf3c842831a2b53af996f61b0e518593e1395da6da20bfc556946b",
+      "originalSha256": "806660354a165373eda610656effcfaf2e8b7563fb2890f0beaa4c169de78554",
+      "newSha256": "c1ba7301da3b1c801f73852df211859851544098df56e2aff6e572489b06a7f2",
       "chapters": 3,
       "photos": [
         "media/siti-web-1200.webp"
@@ -461,8 +461,8 @@
       "type": "servizio",
       "family": 3,
       "composition": "dossier",
-      "originalSha256": "d9214a745a3a55a3a0b7a8b313ff153091852c25d4988321376ff46fff3f480c",
-      "newSha256": "f908b642dbe979f49b6d5323985982ffa34454553abc82c3870adb0d18bd65fe",
+      "originalSha256": "d3c44e39005839e1cf064bb2d08e4fd869588d405910b64d26da19af9490c87b",
+      "newSha256": "5c77eabb2a59e1b3fbaef1658e8a70929cbb8948e259fcc6a92d184be0bf3562",
       "chapters": 3,
       "photos": [
         "media/social-media-1200.webp"
@@ -473,8 +473,8 @@
       "type": "servizio",
       "family": 5,
       "composition": "process",
-      "originalSha256": "59e46a9afe505ce1d2753d6f4f01fbaefe0bfaa7f8d49b58855b34e337b7e4f3",
-      "newSha256": "73416d363cc33eb96842b25f44a18d8d5a9b71232d6c228b10002731dae9ebae",
+      "originalSha256": "3bc6062297e56712cd7c2d3d4bdd316b7ea7778a89d9387b215c48ea4a7ece00",
+      "newSha256": "18f49a3d7e0f7faa0fca62631d4e532151fe866d1c9445697350acff6dbf9ab0",
       "chapters": 5,
       "photos": [
         "media/sostenibilita-1200.webp"
@@ -485,8 +485,8 @@
       "type": "servizio",
       "family": 1,
       "composition": "focus",
-      "originalSha256": "90122fa83a310a5af7c9a9bebc3b2aa840fbbabb7ef9b6e4636c9db145e91228",
-      "newSha256": "a022ad95ff8e6430c8f70f45151fb4c6384fa24c4d22d257491838e9efa94463",
+      "originalSha256": "04f807d8b4230e420b6c64ecb2aab604ecd4622624460671d6b1872207745970",
+      "newSha256": "7be43b989acdda93974d8b7566c7fe84681f71c598a7701b92121d59288524ad",
       "chapters": 5,
       "photos": [
         "media/startup-spin-off-open-innovation-audit03-1200.webp"
@@ -497,8 +497,8 @@
       "type": "servizio",
       "family": 0,
       "composition": "dossier",
-      "originalSha256": "f1dcf64b1b6ebcc395ef4bb7facf2a0b7957baf511f38dd88925458f28c4ac2c",
-      "newSha256": "808865172c3c2471fdd757a6b32fcca308f7a40dde97470cccd5d4830f75aea0",
+      "originalSha256": "e718f0ca572535ff504dc2aa0d53badf18c85ee0c6d45a1ebf7f1f3276ce2314",
+      "newSha256": "8d45fcac26aacf77b83c7d94226688a698bdd203c0abeb288c6712bf98d33680",
       "chapters": 3,
       "photos": [
         "media/strategia-sviluppo-pmi-audit03-1200.webp"
@@ -510,6 +510,6 @@
     "servizi.html"
   ],
   "homepageUnchanged": true,
-  "privacyDocumentUnchanged": false,
+  "privacyDocumentUnchanged": true,
   "faqReviewsPartners": "Existing homepage sections preserved, no duplicate pages"
 }
