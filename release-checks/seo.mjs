@@ -19,6 +19,6 @@ for(const file of pages){
  if(file==='index.html')assert(graph.some(g=>g['@type']==='WebSite'));
 }
 const sitemap=[...fs.readFileSync(new URL('sitemap.xml',root),'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-assert.equal(new Set(sitemap).size,45);assert.equal(sitemap.length,45);
+assert.equal(new Set(sitemap).size,pages.length);assert.equal(sitemap.length,pages.length);
 for(const file of pages)assert(sitemap.includes(origin+(file==='index.html'?'':file)));
-console.log('PASS SEO: 45 unique titles/descriptions, H1, OG, aligned article images, organization, WebSite and sitemap.');
+console.log('PASS SEO: unique titles/descriptions, H1, OG, aligned article images, organization, WebSite and sitemap.');

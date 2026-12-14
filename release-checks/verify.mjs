@@ -1,11 +1,12 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';
+import {manifest as approvedBase} from '../design-tools/base.mjs';
 const manifest=JSON.parse(fs.readFileSync(new URL('./manifest.json',import.meta.url)));
 const root=new URL('../',import.meta.url),hash=(b,file)=>crypto.createHash('sha256').update(manifest.hashNormalization==='lf-text-v1'&&(file==='CNAME'||/\.(?:html|css|js|xml|txt|md|json|svg)$/i.test(file))?b.toString('utf8').replace(/\r\n/g,'\n'):b).digest('hex');
 for(const [file,expected] of Object.entries(manifest.files))assert.equal(hash(fs.readFileSync(new URL(file,root)),file),expected,'Approved production file changed: '+file);
 const sitemap=fs.readFileSync(new URL('sitemap.xml',root),'utf8'),robots=fs.readFileSync(new URL('robots.txt',root),'utf8');
-assert.match(robots,/Allow: \//);assert(!/Disallow:\s*\/\s*(?:\n|$)/.test(robots));assert.equal([...sitemap.matchAll(/<loc>/g)].length,45);
+assert.match(robots,/Allow: \//);assert(!/Disallow:\s*\/\s*(?:\n|$)/.test(robots));assert.equal([...sitemap.matchAll(/<loc>/g)].length,manifest.pages.length);
 for(const file of manifest.pages){const html=fs.readFileSync(new URL(file,root),'utf8');assert(!/noindex|nofollow/.test(html),'Indexing blocked: '+file);assert(html.includes('href="https://www.consulhubpro.it/'+(file==='index.html'?'':file)+'"'),'Canonical: '+file);assert.match(html,/<meta name="robots" content="index,follow">/);}
-assert.equal(manifest.pages.length,45);console.log('PASS: 45 production pages, canonicals, sitemap, robots and approved file hashes.');
+assert.deepEqual(manifest.pages,[...approvedBase.pages,'costo-assunzione-dipendente.html']);console.log('PASS: all approved production pages, canonicals, sitemap, robots and approved file hashes.');
 // Scan every publishable text file, including legacy directories and generated scripts.
 const forbidden=/form(?:a)?[\s._-]*azienda|e[\s._-]*b[\s._-]*i[\s._-]*l[\s._-]*p|f[\s._-]*i[\s._-]*s[\s._-]*a[\s._-]*p[\s._-]*i/gi;
 function checkPublicDirectory(directory){for(const entry of fs.readdirSync(directory,{withFileTypes:true})){
