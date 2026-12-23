@@ -278,19 +278,19 @@ html.js .v4-reveal-l.is-in { opacity: 1; transform: none; }
   max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
   filter:none!important;opacity:1!important;transition:none;transform:scale(var(--partner-optical,1));
 }
-.v4-home .partner-logo img[src$="ae7.webp"]{--partner-optical:1.55}
-.v4-home .partner-logo img[src$="federservizi_integrati_srl_logo.jpg"]{--partner-optical:2.05}
-.v4-home .partner-logo img[src$="prolaw.webp"]{--partner-optical:1.73}
-.v4-home .partner-logo img[src$="golden.jpg"]{--partner-optical:1.15}
-.v4-home .partner-logo img[src$="geocom.jpg"]{--partner-optical:.84}
-.v4-home .partner-logo img[src$="italian-ventures.jpg"]{--partner-optical:1.04}
-.v4-home .partner-logo img[src$="right-choice.jpg"]{--partner-optical:1.38}
-.v4-home .partner-logo img[src$="atlante.jpg"]{--partner-optical:.86}
+.v4-home .partner-logo img[data-partner-original$="ae7.webp"]{--partner-optical:1.55}
+.v4-home .partner-logo img[data-partner-original$="federservizi_integrati_srl_logo.jpg"]{--partner-optical:2.05}
+.v4-home .partner-logo img[data-partner-original$="prolaw.webp"]{--partner-optical:1.73}
+.v4-home .partner-logo img[data-partner-original$="golden.jpg"]{--partner-optical:1.15}
+.v4-home .partner-logo img[data-partner-original$="geocom.jpg"]{--partner-optical:.84}
+.v4-home .partner-logo img[data-partner-original$="italian-ventures.jpg"]{--partner-optical:1.04}
+.v4-home .partner-logo img[data-partner-original$="right-choice.jpg"]{--partner-optical:1.38}
+.v4-home .partner-logo img[data-partner-original$="atlante.jpg"]{--partner-optical:.86}
 /* The two dark-backed original marks retain their brand-supplied background.
    No generated or recolored logo files. */
 @media(max-width:760px){
  .v4-home .partner summary .partner-logo{width:102px;height:46px;flex-basis:102px}
- .v4-home .partner-logo img[src$="federservizi_integrati_srl_logo.jpg"]{--partner-optical:1.95}
+ .v4-home .partner-logo img[data-partner-original$="federservizi_integrati_srl_logo.jpg"]{--partner-optical:1.95}
 }
 
 /* Local preview only: blue monochrome optical treatment, no image file changed.
@@ -300,12 +300,12 @@ html.js .v4-reveal-l.is-in { opacity: 1; transform: none; }
 .v4-home .partner summary .partner-logo img,
 .v4-home .partner[open] .partner-logo img,
 .v4-home .partner summary:hover .partner-logo img{filter:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22ink%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeColorMatrix%20in%3D%22SourceGraphic%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%20-0.4252%20-1.4304%20-0.1444%200%202%22%20result%3D%22key%22%2F%3E%3CfeFlood%20flood-color%3D%22%23215b80%22%20result%3D%22color%22%2F%3E%3CfeComposite%20in%3D%22color%22%20in2%3D%22key%22%20operator%3D%22in%22%20result%3D%22colored%22%2F%3E%3CfeComposite%20in%3D%22colored%22%20in2%3D%22SourceAlpha%22%20operator%3D%22in%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#ink")!important}
-.v4-home .partner summary .partner-logo img[src$="atlante.jpg"],
-.v4-home .partner summary .partner-logo img[src$="right-choice.jpg"],
-.v4-home .partner[open] .partner-logo img[src$="atlante.jpg"],
-.v4-home .partner[open] .partner-logo img[src$="right-choice.jpg"],
-.v4-home .partner summary:hover .partner-logo img[src$="atlante.jpg"],
-.v4-home .partner summary:hover .partner-logo img[src$="right-choice.jpg"]{filter:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22ink%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeColorMatrix%20in%3D%22SourceGraphic%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200.4252%201.4304%200.1444%200%20-0.44%22%20result%3D%22key%22%2F%3E%3CfeFlood%20flood-color%3D%22%23215b80%22%20result%3D%22color%22%2F%3E%3CfeComposite%20in%3D%22color%22%20in2%3D%22key%22%20operator%3D%22in%22%20result%3D%22colored%22%2F%3E%3CfeComposite%20in%3D%22colored%22%20in2%3D%22SourceAlpha%22%20operator%3D%22in%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#ink")!important}
+.v4-home .partner summary .partner-logo img[data-partner-original$="atlante.jpg"],
+.v4-home .partner summary .partner-logo img[data-partner-original$="right-choice.jpg"],
+.v4-home .partner[open] .partner-logo img[data-partner-original$="atlante.jpg"],
+.v4-home .partner[open] .partner-logo img[data-partner-original$="right-choice.jpg"],
+.v4-home .partner summary:hover .partner-logo img[data-partner-original$="atlante.jpg"],
+.v4-home .partner summary:hover .partner-logo img[data-partner-original$="right-choice.jpg"]{filter:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22ink%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeColorMatrix%20in%3D%22SourceGraphic%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200.4252%201.4304%200.1444%200%20-0.44%22%20result%3D%22key%22%2F%3E%3CfeFlood%20flood-color%3D%22%23215b80%22%20result%3D%22color%22%2F%3E%3CfeComposite%20in%3D%22color%22%20in2%3D%22key%22%20operator%3D%22in%22%20result%3D%22colored%22%2F%3E%3CfeComposite%20in%3D%22colored%22%20in2%3D%22SourceAlpha%22%20operator%3D%22in%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#ink")!important}
 
 /* Match existing two-pixel track padding to avoid invisible initial snap scroll. */
 .review-track{scroll-padding-inline:2px;}
@@ -314,3 +314,13 @@ html.js .v4-reveal-l.is-in { opacity: 1; transform: none; }
    Nessun elemento con Newsreader e visibile nel primo schermo: i titoli hero usano Bricolage/Manrope. */
 body.v4-home{--serif:Georgia,"Times New Roman",serif;--v4-serif:Georgia,"Times New Roman",serif;}
 html.v4-serif-ready body.v4-home{--serif:"Newsreader",Georgia,"Times New Roman",serif;--v4-serif:"Newsreader",Georgia,"Times New Roman",serif;}
+
+/* Original artwork retained; pre-render the approved blue luminance treatment as transparent PNG to avoid browser-dependent SVG URL filters. */
+.v4-home .partner summary .partner-logo img[data-partner-original],.v4-home .partner[open] .partner-logo img[data-partner-original],.v4-home .partner summary:hover .partner-logo img[data-partner-original]{filter:none!important;opacity:1!important}
+
+/* Maintain original no-script photo/typography; the real fallback img is in noscript. */
+html.no-js body.v4-home{--serif:"Newsreader",Georgia,"Times New Roman",serif;--v4-serif:"Newsreader",Georgia,"Times New Roman",serif}
+html.no-js .duo img[data-defer-src]{display:none}
+
+/* Lossless encoding alternative; original PNG is retained for browser fallback. */
+.v4-home .brand picture{display:flex;align-items:center}

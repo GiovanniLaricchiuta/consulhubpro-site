@@ -539,3 +539,9 @@ html.js .v4-inner .inner-hero .inner-visual { animation: v4HeroVis 1.2s var(--v4
 .v4-inner .technical-copy .pillar-reading-path a:hover{box-shadow:none}
 .v4-inner .inner-visual .family-glyph{box-shadow:none}
 .v4-inner .eyebrow,.v4-inner .section-label,.v4-inner .inner-hero-base{letter-spacing:.075em}
+
+/* Homepage editorial duotone, strictly scoped to identified photographic assets. Captions, logos, icons and vectors are unaffected. */
+.chp-photo-blue{display:block;position:relative;isolation:isolate;overflow:hidden;background:#2a6ea6;line-height:0}
+.chp-photo-blue picture{display:block;background:transparent!important}
+.chp-photo-blue img{filter:grayscale(1) contrast(1.08) brightness(1.1);mix-blend-mode:luminosity;opacity:.97}
+.chp-photo-blue::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,27,38,.02),rgba(7,27,38,.12))}
