@@ -68,3 +68,36 @@ body.tv-in .mobile-dock,body.tv-in .to-top{visibility:hidden!important;pointer-e
 @media(max-width:699px){.tv-sticky{padding-top:104px;padding-bottom:50px;gap:4px}.tv-copy h1{font-size:clamp(34px,7vw,42px);line-height:1.02;margin-bottom:5px}.tv-message{font-size:12px;margin-bottom:6px}.tv-guide{font-size:10px;margin-top:4px}.tv-paper{height:29%}.tv-sheet{gap:3px}.tv-footer{bottom:12px}.tv-copy .tv-cta{min-height:37px}.tv-paper.is-open .tv-link{font-size:10px}}
 @media(max-width:699px) and (max-height:680px){.tv-sticky{padding-top:104px;padding-bottom:46px}.tv-copy h1{font-size:34px}.tv-table{min-height:0}.tv-question{font-size:16px}.tv-answer{font-size:10px}.tv-paper[data-resolved=true] .tv-question{font-size:13px}}
 @media(min-width:1000px){.tv-copy h1{font-size:clamp(48px,4.2vw,68px);max-width:100%}.tv-copy{padding-right:7%}}
+
+/* Explicit opt-in only: preserve the operating system's reduced-motion preference until the visitor chooses replay. */
+@media(prefers-reduced-motion:reduce){#scena-01.tv-experience.tv-live.tv-motion-optin{height:450vh!important}.tv-motion-optin .tv-sticky{position:sticky}.tv-motion-optin .tv-handshadow{display:block}.tv-motion-optin .tv-copy h1{transition:opacity 250ms}}
+
+/* Automatic hero on both desktop and mobile; one viewport without scroll runway. */
+#scena-01.tv-experience.tv-live.tv-auto-story{height:100vh!important;height:100svh!important}.tv-auto-story .tv-sticky{position:relative}
+
+/* Narrative first paint: the normal-motion table is blank before deferred JS runs.
+   The guard is never installed for explicit reduced motion or disabled JS. */
+html.tv-booting #scena-01.tv-experience{height:100vh!important;height:100svh!important}
+html.tv-booting .tv-paper{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+.tv-hand{position:absolute;left:0;top:0;width:58%;opacity:0;pointer-events:none;z-index:25;transform:translate(-94%,-48%);transform-origin:center;will-change:transform,opacity,left,top;filter:drop-shadow(3px 8px 7px rgba(58,37,22,.20))}
+.tv-hand.from-right{transform:translate(-6%,-48%) scaleX(-1)}
+.tv-hand img{display:block;width:100%;height:auto;max-width:none;user-select:none;object-fit:contain}
+.tv-papers{overflow:visible;clip-path:inset(-5% -5% -5% 0)}
+@media(max-width:699px){.tv-hand{width:63%}.tv-auto-story .tv-copy{min-height:180px}}
+@media(max-width:699px) and (max-height:680px){.tv-auto-story .tv-copy{min-height:152px}}
+@media(prefers-reduced-motion:reduce){.tv-hand{display:none}.tv-motion-optin .tv-hand{display:block}}
+@media(max-width:699px){.tv-papers{clip-path:inset(-2% -2% -2% -2%)}}
+
+
+/* Official CHP intervention identity. Wordmark measured x=72..431 (360px of 500).
+   Image remains original, center crop shows 240px lettering desktop / 200px mobile. */
+.tv-coordination{display:flex;flex-direction:column;align-items:flex-start;gap:14px;position:absolute;top:0;left:0;right:9%;z-index:2;visibility:hidden;opacity:0;pointer-events:none}
+.tv-coordination-mark{display:block;position:relative;width:244px;height:68px;overflow:hidden;flex:none}
+.tv-coordination-mark img{display:block;position:absolute;left:-46px;top:50%;width:333.333px;height:auto;max-width:none;transform:translateY(-51%)}
+.tv-coordination-claim{margin:0;color:#14283c;font:700 clamp(28px,2.7vw,40px)/1.14 TVBricolage,Manrope,system-ui,sans-serif;letter-spacing:-.02em;max-width:16ch}
+.tv-experience[data-story-phase="organize"] .tv-coordination{visibility:visible;opacity:clamp(0,calc((var(--p,0) - .43) * 55),1)}
+.tv-experience[data-story-phase="organize"] .tv-copy h1,.tv-experience[data-story-phase="organize"] .tv-message{opacity:0!important;pointer-events:none}
+html.tv-booting .tv-coordination{visibility:hidden;opacity:0}
+@media(max-width:699px){.tv-coordination{right:0;gap:3px}.tv-coordination-mark{width:204px;height:39px}.tv-coordination-mark img{width:277.778px;left:-38px}.tv-coordination-claim{font-size:clamp(20px,5.7vw,25px);max-width:100%;line-height:1.13}}
+@media(max-width:699px) and (max-height:680px){.tv-coordination-mark{height:37px}.tv-coordination-claim{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.tv-experience:not(.tv-motion-optin) .tv-coordination{visibility:hidden;opacity:0}.tv-experience:not(.tv-motion-optin) .tv-copy h1,.tv-experience:not(.tv-motion-optin) .tv-message{opacity:1!important}}
