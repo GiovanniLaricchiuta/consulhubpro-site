@@ -1,0 +1,308 @@
+/* ==========================================================================
+   ConsulHub Pro — V4 «Atlante luminoso»
+   Design system unico per homepage e sottopagine. CSS originale CHP.
+   Caricato dopo v3/site.css (chrome e base) su tutte le pagine.
+   ========================================================================== */
+
+@font-face { font-family: 'Newsreader'; src: url('../assets/fonts/newsreader-latin-400-normal.woff2') format('woff2'); font-weight: 400 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Newsreader'; src: url('../assets/fonts/newsreader-latin-400-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url('../assets/fonts/manrope-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url('../assets/fonts/manrope-latin-800-normal.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+
+:root {
+  --v4-paper: #f7f6f1;
+  --v4-paper-2: #efede5;
+  --v4-white: #fffefb;
+  --v4-ink: #102335;
+  --v4-muted: #4e5f6c;
+  --v4-blue: #0752b8;
+  --v4-blue-deep: #063f8f;
+  --v4-teal: #0b7285;
+  --v4-cyan: #7adce9;
+  --v4-line: #d9dcde;
+  --v4-line-soft: #e8e9e6;
+  --v4-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --v4-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --v4-ease: cubic-bezier(.22, .61, .36, 1);
+  --v4-out: cubic-bezier(.16, 1, .3, 1);
+  --v4-head: 88px;
+  --v4-gutter: clamp(22px, 4.6vw, 64px);
+  --v4-shadow: 0 22px 48px rgba(16, 35, 53, .09);
+}
+
+/* ---------- Transizioni native di pagina ---------- */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: v4VtOut .24s ease both; }
+::view-transition-new(root) { animation: v4VtIn .44s var(--v4-out) both; }
+@keyframes v4VtOut { to { opacity: 0; transform: translateY(-4px); } }
+@keyframes v4VtIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Barra di avanzamento lettura (sottopagine) ---------- */
+.v4-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 120; pointer-events: none; background: transparent; }
+.v4-progress i { display: block; height: 100%; width: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--v4-blue), var(--v4-cyan)); transition: transform .12s linear; }
+
+/* ---------- Header: rifiniture del chrome unico ---------- */
+.site-header { height: var(--v4-head); }
+.header-inner { height: var(--v4-head); }
+.site-header.is-scrolled { box-shadow: 0 10px 30px rgba(16, 35, 53, .07); }
+.site-header .brand { width: 190px; height: 44px; }
+.site-header .brand img { height: 166px; filter: none; }
+.site-header.is-over .brand, .brand-light, .site-footer .brand, .mm-top .brand { background: transparent; box-shadow: none; border-radius: 0; }
+.site-header.is-over .brand img, .brand-light img, .site-footer .brand img, .mm-top .brand img { filter: none; }
+.nav-link.is-current { color: var(--v4-blue); }
+.nav-link:focus-visible, .nav-trigger:focus-visible, .burger:focus-visible, .header-cta:focus-visible { outline: 2px solid var(--v4-blue); outline-offset: 3px; border-radius: 3px; }
+.site-header .header-cta { border-radius: 3px; }
+.mega { border-top: 2px solid var(--v4-blue); }
+.mega-areas a span { color: var(--v4-teal); }
+.mega-col li a { transition: color .2s, padding .25s var(--v4-out); }
+.mega-group { font-family: var(--v4-serif); }
+.mobile-menu .mm-main a { font-family: var(--v4-serif); }
+.mobile-menu .mm-main a[aria-current="page"] { color: var(--v4-blue); }
+
+/* ---------- Footer unificato: rifiniture ---------- */
+.site-footer { background: linear-gradient(180deg, #f4f2ec 0%, #efede5 100%); color: var(--v4-ink); border-top: 1px solid var(--v4-line); }
+.site-footer .footer-h { color: var(--v4-teal); }
+.site-footer a { transition: color .2s, padding-left .25s var(--v4-out); }
+.site-footer .footer-cols a:hover, .site-footer .footer-sitemap a:hover { color: var(--v4-blue); }
+.site-footer .footer-tag em { color: var(--v4-teal); }
+.site-footer .powered { color: var(--v4-muted); }
+
+/* ---------- Dock mobile e pulsante su ---------- */
+.mobile-dock { background: rgba(255, 254, 251, .92); border-top: 1px solid var(--v4-line); }
+.mobile-dock .dock-call { background: var(--v4-blue); color: #fff; }
+.mobile-dock .dock-wa { color: var(--v4-ink); }
+.to-top { background: var(--v4-white); color: var(--v4-blue); border-color: var(--v4-line); box-shadow: 0 10px 24px rgba(16, 35, 53, .14); }
+.to-top:hover { background: var(--v4-blue); color: #fff; border-color: var(--v4-blue); }
+
+/* ---------- Pannello privacy (sottopagine) ---------- */
+#privacy-panel { background: var(--v4-white); color: var(--v4-ink); border-radius: 6px; box-shadow: 0 30px 80px rgba(16, 35, 53, .22); max-width: 640px; }
+#privacy-panel::backdrop { background: rgba(16, 35, 53, .32); }
+#privacy-panel h2 { font-family: var(--v4-serif); letter-spacing: -.02em; }
+#privacy-panel a { color: var(--v4-blue); }
+.close-privacy { color: var(--v4-ink); }
+
+/* ---------- Movimento condiviso: reveal, magnetici, parallasse ---------- */
+html.js .v4-reveal { opacity: 0; transform: translate3d(0, 26px, 0); transition: opacity .85s var(--v4-ease), transform .85s var(--v4-out); transition-delay: var(--d, 0ms); will-change: opacity, transform; }
+html.js .v4-reveal.is-in { opacity: 1; transform: none; }
+html.js .v4-reveal-l { opacity: 0; transform: translate3d(-22px, 0, 0); transition: opacity .85s var(--v4-ease), transform .85s var(--v4-out); transition-delay: var(--d, 0ms); }
+html.js .v4-reveal-l.is-in { opacity: 1; transform: none; }
+.v4-magnetic { transition: transform .35s var(--v4-out), box-shadow .35s var(--v4-ease), border-color .3s; will-change: transform; }
+
+/* ---------- Homepage V4: direzione artistica e WOW ---------- */
+.v4-ticker {
+  position: relative; overflow: hidden; background: var(--v4-paper-2);
+  border-top: 1px solid var(--v4-line); border-bottom: 1px solid var(--v4-line);
+  padding: 15px 0; color: var(--v4-ink);
+}
+.v4-ticker-track { display: flex; align-items: center; gap: 34px; width: max-content; animation: v4Ticker 38s linear infinite; }
+.v4-ticker-track span { font: 400 clamp(20px, 2vw, 28px)/1 var(--v4-serif); letter-spacing: -.01em; white-space: nowrap; }
+.v4-ticker-track span:nth-child(4n+1) { font-style: italic; color: var(--v4-teal); }
+.v4-ticker-track i { font-style: normal; font-size: 11px; color: var(--v4-blue); opacity: .7; }
+@keyframes v4Ticker { to { transform: translateX(-50%); } }
+
+/* Sezioni: luce, profondità, transizioni */
+.v4-home .section { position: relative; }
+.v4-home .section::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(ellipse 46% 34% at 88% 4%, rgba(122, 220, 233, .14), transparent 70%);
+  opacity: 0; transition: opacity 1.2s var(--v4-ease);
+}
+.v4-home .section.is-in::before, .v4-home .section.v4-seen::before { opacity: 1; }
+.v4-home .section > .wrap { position: relative; z-index: 1; }
+.v4-home .sec-head { position: relative; }
+.v4-home .sec-head::after { content: ''; display: block; height: 1px; margin-top: 34px; background: linear-gradient(90deg, var(--v4-line), transparent); transform: scaleX(0); transform-origin: left; transition: transform 1.1s var(--v4-out); }
+.v4-home .sec-head.is-in::after { transform: scaleX(1); }
+.v4-home .bignum { transition: color .6s, -webkit-text-stroke-color .6s; }
+.v4-home .sec-head:hover .bignum { -webkit-text-stroke-color: rgba(7, 82, 184, .55); }
+
+/* Parallasse controllata (scroll-driven, solo browser recenti) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .v4-home .editorial-figure img, .v4-home .pillar-media img, .v4-home .macro-visual img, .v4-home .article-thumb img {
+      animation: v4Par linear both; animation-timeline: view(); animation-range: entry 0% exit 100%;
+    }
+    .v4-home .macro-ghost { animation: v4Ghost linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+  }
+}
+@keyframes v4Par { from { transform: translate3d(0, -3.5%, 0) scale(1.06); } to { transform: translate3d(0, 3.5%, 0) scale(1.06); } }
+@keyframes v4Ghost { from { transform: translate3d(0, 26px, 0); } to { transform: translate3d(0, -26px, 0); } }
+
+/* Microinterazioni: card, tab, liste servizi, bottoni */
+.v4-home .pillar-card, .v4-home .tool-box, .v4-home .article-row, .v4-home .macro-tab, .v4-home .svc-list a { transition: transform .4s var(--v4-out), box-shadow .4s var(--v4-ease), border-color .3s, background-color .3s, color .3s; }
+.v4-home .pillar-card:hover { transform: translateY(-6px); }
+.v4-home .macro-tab:hover .mt-name { transform: translateX(4px); }
+.v4-home .macro-tab .mt-name { transition: transform .35s var(--v4-out); }
+.v4-home .svc-list a:hover { padding-left: 8px; }
+.v4-home .svc-list a i { transition: transform .3s var(--v4-out); }
+.v4-home .svc-list a:hover i { transform: translate(3px, -3px); }
+.v4-home .btn, .v4-home .text-link { transition: transform .3s var(--v4-out), background-color .3s, color .3s, border-color .3s, box-shadow .3s; }
+.v4-home .btn:hover { transform: translateY(-2px); }
+.v4-home .text-link span { transition: transform .3s var(--v4-out); display: inline-block; }
+.v4-home .text-link:hover span { transform: translate(3px, -3px); }
+.v4-home .macro-panel.is-active .macro-visual img { animation: v4PanelIn 1s var(--v4-out) both; }
+.v4-home .macro-panel.is-active .macro-detail > * { animation: v4PanelIn .8s var(--v4-out) both; }
+.v4-home .macro-panel.is-active .macro-detail > *:nth-child(2) { animation-delay: .06s; }
+.v4-home .macro-panel.is-active .macro-detail > *:nth-child(3) { animation-delay: .12s; }
+.v4-home .macro-panel.is-active .macro-detail > *:nth-child(4) { animation-delay: .18s; }
+.v4-home .macro-panel.is-active .macro-detail > *:nth-child(5) { animation-delay: .24s; }
+@keyframes v4PanelIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Titoli homepage: sottolineatura animata dell'italico */
+.v4-home h2 em { position: relative; }
+.v4-home .sec-head.is-in h2 em::after { content: ''; position: absolute; left: 0; right: 0; bottom: .04em; height: 1px; background: currentColor; opacity: .35; transform-origin: left; animation: v4Underline 1.1s var(--v4-out) both; animation-delay: .25s; }
+@keyframes v4Underline { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Apertura: alone luminoso che segue il puntatore */
+.v4-home .opening.v3-hero::after {
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(420px circle at var(--mx, 70%) var(--my, 40%), rgba(255, 255, 255, .32), transparent 62%);
+  mix-blend-mode: soft-light; opacity: .9;
+}
+
+/* Chiusura: bordo luminoso */
+.v4-home .final-cta { box-shadow: 0 30px 70px rgba(7, 82, 184, .22); }
+
+/* ---------- Riduzione del movimento ---------- */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+  .v4-ticker-track { animation: none; }
+  html.js .v4-reveal, html.js .v4-reveal-l { opacity: 1 !important; transform: none !important; }
+  .v4-home .macro-panel.is-active .macro-visual img, .v4-home .macro-panel.is-active .macro-detail > * { animation: none; }
+  .v4-home .sec-head.is-in h2 em::after { animation: none; }
+}
+@media (max-width: 1179px) {
+  .site-header .header-cta { display: none; }
+  .site-header .mobile-call { display: inline-flex; }
+  .site-header .burger { display: inline-flex; }
+}
+@media (max-width: 420px) {
+  .site-header .mobile-call { display: none; }
+}
+@media (max-width: 760px) {
+  .v4-ticker { padding: 12px 0; }
+  .v4-ticker-track { gap: 22px; }
+  .site-header .brand { width: 158px; height: 38px; }
+  .site-header .brand img { height: 140px; }
+}
+
+
+/* Taste 2.6 editorial refinement: no layout or navigation changes. */
+:root{--v4-paper:#f7f5ef;--v4-paper-2:#efeee8;--v4-white:#fffdf8;--v4-line:#d1d6d3;--v4-shadow:0 12px 30px rgba(16,35,53,.07)}
+.site-header.is-scrolled{box-shadow:0 4px 16px rgba(16,35,53,.05)}
+.site-header .header-cta,.v4-home .btn-primary,.v4-home .btn-white{box-shadow:none}
+.site-footer{background:#eeeee9}
+.v4-progress i{background:var(--v4-blue)}
+.v4-home .sec-head::after{background:var(--v4-line)}
+.v4-home .final-cta{box-shadow:none}
+.v4-home .v4-ticker-track{animation-iteration-count:1;animation-fill-mode:both}
+.v4-home .v4-ticker-track span{font-style:normal!important;color:var(--v4-ink)!important}
+.v4-home .v4-magnetic{transform:none!important;will-change:auto}
+@media (max-width:760px){#scena-01 .opening-inner{padding-top:112px!important}}
+
+
+/* CHP independent service explorer: differentiated navigation architecture. */
+@media(min-width:1180px){
+ #mega-servizi .mega-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 26px;align-items:start}
+ #mega-servizi .mega-intro{grid-column:1/-1;border:0;padding:0;display:block}
+ #mega-servizi .taste-mega-group a{display:block;color:var(--v4-ink);padding:5px 0}
+ #mega-servizi.ip-service-explorer{width:min(980px,calc(100vw - 120px));padding:24px 30px}
+ #mega-servizi.ip-service-explorer .mega-grid{grid-template-columns:minmax(245px,34%) minmax(0,1fr);gap:0 40px;align-items:start}
+ #mega-servizi.ip-service-explorer .mega-intro{grid-column:1;grid-row:1/8;display:block;position:relative;padding:0 22px 0 0;border-right:1px solid var(--v4-line);border-top:0}
+ #mega-servizi.ip-service-explorer .mega-intro h2{font-size:clamp(22px,1.9vw,29px);line-height:1.13;margin:0 0 9px}
+ #mega-servizi.ip-service-explorer .mega-lede{font-size:12px;line-height:1.45;margin:0 0 12px}
+ #mega-servizi.ip-service-explorer .mega-kicker{display:none}
+ #mega-servizi.ip-service-explorer .mega-areas{display:none!important}
+ #mega-servizi.ip-service-explorer .ip-categories{display:grid;gap:4px;padding:4px 0 10px}
+ #mega-servizi .ip-categories button{background:transparent;color:var(--v4-ink);text-align:left;border:0;padding:11px 12px;min-height:44px;font:600 14px/1.3 var(--v4-sans);cursor:pointer;border-left:3px solid transparent;display:flex;justify-content:space-between;align-items:center}
+ #mega-servizi .ip-categories button::after{content:'›';font-size:20px;line-height:.9;opacity:.65}
+ #mega-servizi .ip-categories button[aria-selected="true"]{background:#e8eef5;border-left-color:#125ac0;color:#123b70}
+ #mega-servizi .ip-categories button:hover,#mega-servizi .ip-categories button:focus-visible{outline:2px solid #125ac0;outline-offset:-2px}
+ #mega-servizi.ip-service-explorer .taste-mega-group{grid-column:2;grid-row:1/8;min-width:0;padding-top:7px}
+ #mega-servizi.ip-service-explorer .taste-mega-group[hidden]{display:none!important}
+ #mega-servizi.ip-service-explorer .taste-mega-group .mega-group{font-size:clamp(26px,2.4vw,36px);line-height:1.14;border:0;margin:0 0 15px;padding:0;max-width:22ch}
+ #mega-servizi.ip-service-explorer .taste-mega-group ul{display:grid;gap:0;list-style:none;padding:0;margin:0}
+ #mega-servizi.ip-service-explorer .taste-mega-group li a:not(.ip-overview){display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--v4-line);padding:13px 10px 13px 0;font:600 15px/1.35 var(--v4-sans);color:var(--v4-ink);text-decoration:none}
+ #mega-servizi.ip-service-explorer .taste-mega-group li a:not(.ip-overview)::after{content:'↗';margin-left:10px;color:var(--v4-blue)}
+ #mega-servizi.ip-service-explorer .ip-overview{display:inline-block;font:600 13px/1.4 var(--v4-sans);color:var(--v4-blue);margin:0 0 12px;border-bottom:1px solid var(--v4-blue);text-decoration:none}
+ #mega-servizi.ip-service-explorer .mega-all{margin-top:9px}
+}
+@media(max-width:1179px){
+ .mobile-menu .mm-main{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;margin-bottom:18px}
+ .mobile-menu .mm-main>a{display:flex;align-items:center;min-height:48px;padding:10px 11px;font:600 15px/1.3 Manrope,Arial,sans-serif;border:1px solid #ffffff36;border-radius:4px}
+ .mobile-menu .mm-main>a small{display:none}
+ .mobile-menu .mm-acc summary{font-family:Manrope,Arial,sans-serif;font-weight:600;min-height:48px}
+}
+
+/* Independent chapter disclosure: replace CMXDS-like vertical timeline and numbered mobile strip. */
+.v4-home .ip-chapter-index{position:fixed;top:50%;left:max(20px,calc(50vw - 660px + 34px));transform:translateY(-50%);width:184px;z-index:60}
+.v4-home .ip-chapter-detail{width:100%;margin:0;padding:0;position:relative;background:#fffdf8;border:1px solid #d1d6d3;border-radius:4px;box-shadow:0 6px 20px #14283c10}
+.v4-home .ip-chapter-detail summary{list-style:none;padding:10px 12px;line-height:1.2;display:flex;flex-direction:column;gap:4px;position:relative;cursor:pointer;font:600 10px/1.2 Manrope,Arial,sans-serif;color:#465c63;min-height:44px}
+.v4-home .ip-chapter-detail summary::-webkit-details-marker{display:none}
+.v4-home .ip-chapter-detail summary:after{content:'+';position:absolute;right:11px;top:10px;color:#0752a8;font-size:17px}
+.v4-home .ip-chapter-detail[open] summary:after{content:'−'}
+.v4-home .ip-current-chapter{font:700 14px/1.3 Manrope,Arial,sans-serif;color:#14283c;max-width:145px}
+.v4-home .ip-chapter-list{padding:5px 8px 8px;border-top:1px solid #d1d6d3;max-height:58vh;overflow:auto;overscroll-behavior:contain}
+.v4-home .ip-chapter-list .rail-link{border:0;position:relative;padding:11px 8px;display:block;font:600 13px/1.2 Manrope,Arial,sans-serif;border-radius:3px;color:#14283c;min-height:36px}
+.v4-home .ip-chapter-list .rail-link::before{display:none}
+.v4-home .ip-chapter-list .rail-link.is-active{background:#e8eef5;color:#0752a8;padding-left:8px}
+.v4-home .ip-chapter-list .rail-link:focus-visible,.v4-home .ip-chapter-detail summary:focus-visible{outline:2px solid #0752a8;outline-offset:-2px}
+.v4-home .chapter-strip{display:none!important}
+.v4-home .sec-head .bignum,.v4-home .sec-head>.eyebrow>span{display:none!important}
+.v4-home .sec-head .sec-row{display:block!important}
+.v4-home .sec-head .sec-copy{grid-column:auto}
+.v4-home .partner-logo img{filter:none;opacity:1}
+@media(max-width:1179px){
+ .v4-home .ip-chapter-index{display:block;position:fixed;left:14px;right:auto;top:auto;bottom:72px;width:180px;transform:none;z-index:60}
+ .v4-home .ip-chapter-detail summary{min-height:44px;padding:8px 10px;background:#fffdf8}
+ .v4-home .ip-chapter-list{position:absolute;bottom:100%;left:0;width:230px;background:#fffdf8;border:1px solid #d1d6d3;border-radius:4px 4px 0 0;box-shadow:0 5px 18px #14283c22;max-height:min(55vh,380px)}
+ .v4-home .ip-chapter-list .rail-link{min-height:42px}
+}
+.v4-home.tv-in .ip-chapter-index{visibility:hidden!important;pointer-events:none!important}
+.v4-home .partner summary .partner-name{order:1;flex:1;min-width:0}
+.v4-home .partner summary .partner-logo{order:2;width:72px;height:36px;padding:3px 4px;flex-shrink:0}
+.v4-home .partner summary .partner-plus{order:3;flex-shrink:0}
+
+/* Partner: presentation only; use the approved accordion and original logos.
+   Remove white holder, integrate the original white-backed logo through compositing.
+   Brand colors preserved until monochrome variants / guidelines are qualified. */
+.v4-home .partner summary .partner-logo {
+  order:2; width:124px; height:56px; padding:0; flex:0 0 124px;
+  background:transparent!important; border:0!important; border-radius:0!important;
+  box-shadow:none!important; overflow:hidden; display:flex; align-items:center;
+  justify-content:center; mix-blend-mode:multiply;
+}
+.v4-home .partner summary .partner-logo img,
+.v4-home .partner[open] .partner-logo img,
+.v4-home .partner summary:hover .partner-logo img {
+  max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
+  filter:none!important;opacity:1!important;transition:none;transform:scale(var(--partner-optical,1));
+}
+.v4-home .partner-logo img[src$="ae7.webp"]{--partner-optical:1.55}
+.v4-home .partner-logo img[src$="federservizi_integrati_srl_logo.jpg"]{--partner-optical:2.05}
+.v4-home .partner-logo img[src$="prolaw.webp"]{--partner-optical:1.73}
+.v4-home .partner-logo img[src$="golden.jpg"]{--partner-optical:1.15}
+.v4-home .partner-logo img[src$="geocom.jpg"]{--partner-optical:.84}
+.v4-home .partner-logo img[src$="italian-ventures.jpg"]{--partner-optical:1.04}
+.v4-home .partner-logo img[src$="right-choice.jpg"]{--partner-optical:1.38}
+.v4-home .partner-logo img[src$="atlante.jpg"]{--partner-optical:.86}
+/* The two dark-backed original marks retain their brand-supplied background.
+   No generated or recolored logo files. */
+@media(max-width:760px){
+ .v4-home .partner summary .partner-logo{width:102px;height:46px;flex-basis:102px}
+ .v4-home .partner-logo img[src$="federservizi_integrati_srl_logo.jpg"]{--partner-optical:1.95}
+}
+
+/* Local preview only: blue monochrome optical treatment, no image file changed.
+   White matte becomes transparent through luminance key; dark navy original
+   backgrounds on Atlante/Right Choice use inverse key. Subject to partner rights. */
+.v4-home .partner summary .partner-logo{mix-blend-mode:normal}
+.v4-home .partner summary .partner-logo img,
+.v4-home .partner[open] .partner-logo img,
+.v4-home .partner summary:hover .partner-logo img{filter:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22ink%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeColorMatrix%20in%3D%22SourceGraphic%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%20-0.4252%20-1.4304%20-0.1444%200%202%22%20result%3D%22key%22%2F%3E%3CfeFlood%20flood-color%3D%22%23215b80%22%20result%3D%22color%22%2F%3E%3CfeComposite%20in%3D%22color%22%20in2%3D%22key%22%20operator%3D%22in%22%20result%3D%22colored%22%2F%3E%3CfeComposite%20in%3D%22colored%22%20in2%3D%22SourceAlpha%22%20operator%3D%22in%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#ink")!important}
+.v4-home .partner summary .partner-logo img[src$="atlante.jpg"],
+.v4-home .partner summary .partner-logo img[src$="right-choice.jpg"],
+.v4-home .partner[open] .partner-logo img[src$="atlante.jpg"],
+.v4-home .partner[open] .partner-logo img[src$="right-choice.jpg"],
+.v4-home .partner summary:hover .partner-logo img[src$="atlante.jpg"],
+.v4-home .partner summary:hover .partner-logo img[src$="right-choice.jpg"]{filter:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22ink%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeColorMatrix%20in%3D%22SourceGraphic%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200.4252%201.4304%200.1444%200%20-0.44%22%20result%3D%22key%22%2F%3E%3CfeFlood%20flood-color%3D%22%23215b80%22%20result%3D%22color%22%2F%3E%3CfeComposite%20in%3D%22color%22%20in2%3D%22key%22%20operator%3D%22in%22%20result%3D%22colored%22%2F%3E%3CfeComposite%20in%3D%22colored%22%20in2%3D%22SourceAlpha%22%20operator%3D%22in%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#ink")!important}
