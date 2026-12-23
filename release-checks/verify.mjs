@@ -3,6 +3,10 @@ import {manifest as approvedBase} from '../design-tools/base.mjs';
 const manifest=JSON.parse(fs.readFileSync(new URL('./manifest.json',import.meta.url)));
 const root=new URL('../',import.meta.url),hash=(b,file)=>crypto.createHash('sha256').update(manifest.hashNormalization==='lf-text-v1'&&(file==='CNAME'||/\.(?:html|css|js|xml|txt|md|json|svg)$/i.test(file))?b.toString('utf8').replace(/\r\n/g,'\n'):b).digest('hex');
 for(const [file,expected] of Object.entries(manifest.files))assert.equal(hash(fs.readFileSync(new URL(file,root)),file),expected,'Approved production file changed: '+file);
+// Legacy inbound aliases retain their exact path and file integrity without exposing old names in public metadata. The publication scan below still examines every file, including the aliases and manifest.
+const fileNames=fs.readdirSync(root,{withFileTypes:true}).filter(x=>x.isFile()).map(x=>x.name);
+assert.equal(manifest.legacyRoutes.length,2);
+for(const route of manifest.legacyRoutes){const matches=fileNames.filter(f=>crypto.createHash('sha256').update(f).digest('hex')===route.pathSha256);assert.equal(matches.length,1,'Missing or ambiguous historical route');const file=matches[0],bytes=fs.readFileSync(new URL(file,root));assert.equal(hash(bytes,file),route.contentSha256,'Historical redirect changed');const html=bytes.toString('utf8');assert(html.includes('noindex,follow')&&html.includes('rel="canonical" href="'+route.canonical+'"'),'Historical route must explicitly redirect to canonical');}
 const sitemap=fs.readFileSync(new URL('sitemap.xml',root),'utf8'),robots=fs.readFileSync(new URL('robots.txt',root),'utf8');
 assert.match(robots,/Allow: \//);assert(!/Disallow:\s*\/\s*(?:\n|$)/.test(robots));assert.equal([...sitemap.matchAll(/<loc>/g)].length,manifest.pages.length);
 for(const file of manifest.pages){const html=fs.readFileSync(new URL(file,root),'utf8');assert(!/noindex|nofollow/.test(html),'Indexing blocked: '+file);assert(html.includes('href="https://www.consulhubpro.it/'+(file==='index.html'?'':file)+'"'),'Canonical: '+file);assert.match(html,/<meta name="robots" content="index,follow">/);}
