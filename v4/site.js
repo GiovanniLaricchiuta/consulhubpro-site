@@ -381,3 +381,31 @@ intro.querySelector('.mega-areas').after(tabs);menu.classList.add('ip-service-ex
 (()=>{const contactForm=document.getElementById("contact-form"),formStatus=document.getElementById("form-status");if(!document.body.classList.contains("v4-home")||!contactForm||!formStatus)return;
 contactForm.addEventListener('submit',async e=>{e.preventDefault();if(!contactForm.reportValidity())return;const submit=contactForm.querySelector('[type=submit]');submit.disabled=true;contactForm.setAttribute('aria-busy','true');formStatus.textContent='Invio della richiesta in corso…';const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('https://form.taxi/s/33u46gb0',{method:'POST',headers:{Accept:'application/json'},body:new FormData(contactForm),signal:controller.signal});if(!response.ok)throw Error('HTTP '+response.status);const result=await response.json();if(result.success!==true&&result.success!=='true')throw Error('Richiesta non accettata');formStatus.textContent='Richiesta accettata dal servizio di inoltro.';contactForm.reset()}catch{formStatus.textContent='Non è stato possibile confermare l’invio. I campi sono conservati: riprova.'}finally{clearTimeout(timeout);submit.disabled=false;contactForm.removeAttribute('aria-busy')}});
 })();
+
+/* Perf residua mobile: al primo scroll reale o gesto in homepage abilita Newsreader e carica F03 solo quando e vicina al viewport. */
+(function(){
+  var root=document.documentElement;
+  if(!document.body||!document.body.classList.contains('v4-home'))return;
+  var deferred=[].slice.call(document.querySelectorAll('img[data-defer-src]'));
+  function load(img){
+    var ss=img.getAttribute('data-defer-srcset'),src=img.getAttribute('data-defer-src');
+    if(ss&&!img.getAttribute('srcset'))img.setAttribute('srcset',ss);
+    if(src&&!img.getAttribute('src'))img.setAttribute('src',src);
+  }
+  var armed=false,gestures=['wheel','touchstart','keydown','pointerdown'];
+  function arm(){
+    if(armed)return;armed=true;
+    window.removeEventListener('scroll',onWinScroll);
+    gestures.forEach(function(ev){window.removeEventListener(ev,arm,true);});
+    if(!root.classList.contains('v4-serif-ready'))root.classList.add('v4-serif-ready');
+    if(deferred.length){
+      if('IntersectionObserver' in window){
+        var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){load(en.target);io.unobserve(en.target);}});},{root:null,rootMargin:'600px 0px'});
+        deferred.forEach(function(img){io.observe(img);});
+      } else deferred.forEach(load);
+    }
+  }
+  function onWinScroll(){if((window.pageYOffset||document.documentElement.scrollTop||0)>0)arm();}
+  window.addEventListener('scroll',onWinScroll,{passive:true});
+  gestures.forEach(function(ev){window.addEventListener(ev,arm,{passive:true,capture:true});});
+})();

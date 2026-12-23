@@ -100,7 +100,7 @@
     "funnel-marketing.html": "8fae1e86125546a0b92a0ca360b3984bc5055df7dd1551542c489bc0997a4828",
     "gestione-del-rischio.html": "a6a53c07c5cc1517c72c015e2ed2550f2e6ad2fc985c3663a03e3dc13252d135",
     "hr-organizzazione.html": "d2e2fad6e600b8eb4cae36702a21ab2142b1ebcf7aee15b1e4d826c8d6b55dcf",
-    "index.html": "b54f4c25d2b01c5de5f8467478dbf0081d8a3b4144ea9c977dc5097f8cd8e11b",
+    "index.html": "9e751ec4d2f8ea10c603b65739a7884abb09d6aaa90b15433562f3d84f19e5da",
     "inner-lenses.js": "33677c2cd405ad89965b7964b4b4b52ce68e6a0717f0cea050520eed7cac996f",
     "inner-media/lead-1200.webp": "609ef54f519a19c1e3f28d79c6666a122e7e06fe7f004be9804a55e0dfe568bb",
     "inner-media/lead-640.webp": "ed61063df25a9d213b44826e8cfbb6f4f81fb252f927353a4a077dc11d5624f3",
@@ -236,8 +236,8 @@
     "v3/index.html": "001cd8e91e32f486822f0e76b929c9ccdd4130ddce45e783053add394811cfe0",
     "v3/site.css": "ade151e5a2d926c97f9ee6872a984cb23e73726665de9bca5edd7ec1588d22a3",
     "v4/inner.css": "8ec343635a1dc120f6d8889dad6e11eba39412eb7626787d1b8d1acba3fa8217",
-    "v4/site.css": "24bf63c199c0355a3aedbd1b542461818c62d1699d6a95ace33af9b308d5b9c8",
-    "v4/site.js": "25b521309e8de162d8f7bed5c5139cca2213d18237b97cb98bd69103335702ad"
+    "v4/site.css": "536f2494c53c0db425ccf84156afeee1aca6f987fc45a4f3bfc8c0bfaaf3dc4e",
+    "v4/site.js": "0afef6c300866e9a7f4d7f31b078767c7ad234367bfba9e5aed9a961ef19c82e"
   },
   "legacyRoutes": [
     {
